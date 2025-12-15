@@ -1,0 +1,38 @@
+<app-header-component />
+
+<main>
+  <ul id="users">
+    <li>
+      <app-user
+        [Id]="users[0].id"
+        [avatar]="users[0].avatar"
+        [name]="users[0].name"
+        (select)="onselectedUser($event)"
+      />
+    </li>
+    <li>
+      <app-user
+        [Id]="users[0].id"
+        [avatar]="users[1].avatar"
+        [name]="users[1].name"
+        (select)="onselectedUser($event)"
+      />
+    </li>
+    <li>
+      <app-user
+        [Id]="users[0].id"
+        [avatar]="users[2].avatar"
+        [name]="users[2].name"
+        (select)="onselectedUser($event)"
+      />
+    </li>
+    <li>
+      <app-user
+        [Id]="users[0].id"
+        [avatar]="users[3].avatar"
+        [name]="users[3].name"
+        (select)="onselectedUser($event)"
+      />
+    </li>
+  </ul>
+</main>
